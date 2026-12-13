@@ -8,6 +8,7 @@ package-mode = false
 [tool.poetry.dependencies]
 python = "^3.13"
 requests = "^2.34.2"
+python-dotenv = "^1.2.4"
 
 [tool.poetry.group.lint.dependencies]
 flake8 = "^7.4.1"
